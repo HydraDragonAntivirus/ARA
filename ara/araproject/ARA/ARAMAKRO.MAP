@@ -1,0 +1,692 @@
+WATCOM Linker Version 11.0
+Copyright by Sybase, Inc., and its subsidiaries, 1985, 1997.
+Created on:       97/10/04 16:36:18
+Executable Image: aramakro.exe
+creating a DOS/4G executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          0002:00000000        000098b0
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+BEGTEXT                CODE           AUTO           0001:00000000   00000010
+_TEXT                  CODE           AUTO           0001:00000010   00008144
+_NULL                  BEGDATA        DGROUP         0002:00000000   00000004
+_AFTERNULL             BEGDATA        DGROUP         0002:00000004   00000000
+CONST                  DATA           DGROUP         0002:00000004   00000394
+CONST2                 DATA           DGROUP         0002:00000398   00000034
+_DATA                  DATA           DGROUP         0002:000003cc   00001625
+XIB                    DATA           DGROUP         0002:000019f2   00000000
+XI                     DATA           DGROUP         0002:000019f2   00000036
+XIE                    DATA           DGROUP         0002:00001a28   00000000
+YIB                    DATA           DGROUP         0002:00001a28   00000000
+YI                     DATA           DGROUP         0002:00001a28   0000000c
+YIE                    DATA           DGROUP         0002:00001a34   00000000
+TIB                    DATA           DGROUP         0002:00001a34   00000000
+TI                     DATA           DGROUP         0002:00001a34   00000000
+TIE                    DATA           DGROUP         0002:00001a34   00000000
+DATA                   DATA           DGROUP         0002:00001a34   00000000
+_BSS                   BSS            DGROUP         0002:00001a40   00006e64
+STACK                  STACK          DGROUP         0002:000088b0   00001000
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: aramakro.obj(E:\ARA\aramakro.c)
+0002:00001a40+ _eski_dizin
+0002:00001b08+ _yeni_dizin
+0002:00001bd0+ _names
+0002:00008160+ _satir
+0002:000081c4+ _l
+0002:000081c8+ _self_name
+0002:000081dc+ _v_size
+0002:000081e0+ _ndir
+0002:000081e4+ _ffblk
+0002:00008288+ _tcount
+0002:0000828c+ _in2
+0002:00008290+ _l_image
+0002:00008294+ _in
+0002:00008298+ _i
+0002:0000829c+ _j
+0002:000082a0+ _k
+0002:000082a4+ _pcount
+0001:00000010+ mtara_
+0001:000001c8+ explore_
+0001:0000032f+ showhlp_
+0001:00000392  main_
+0002:000003cc+ _surucu
+0002:000003cd+ _yeni_surucu
+0002:000003ce+ _dizin
+0002:00000496+ _dcount
+0002:0000049a+ _mak
+0002:000082a8+ _fcount
+0002:000082ac+ _c_size
+0002:000082b0+ _vcount
+0002:000082b4+ _buldu
+0002:000082b5+ _eski_surucu
+Module: E:\WATCOM\lib386\dos\clib3r.lib(stk)
+0001:0000060f* __STK
+0001:000005fc  __CHK
+0001:0000060c  __GRO
+0001:0000062d* __STKOVERFLOW_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(gtcwd)
+0001:0000063c  getcwd_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(sprintf)
+0001:000006cc  sprintf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(printf)
+0001:000006ed  printf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(spl)
+0001:0000070f  spawnl_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(memset)
+0001:0000072d  memset_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(strlen)
+0001:00000745  strlen_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(memcpy)
+0001:0000075e  memcpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(strcat)
+0001:00000783  strcat_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(open)
+0001:000007b6  open_
+0001:000007da  sopen_
+0001:00000a18* __set_binary_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(remove)
+0001:00000a7d  remove_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(read)
+0001:00000a82  read_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(memcmp)
+0001:00000b7b  memcmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(close)
+0001:00000b99  close_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(findfirs)
+0001:00000b9e  _findfirst_
+0001:00000beb  __dos_finddata_cvt_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(_strcmp)
+0001:00000c50  strcmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(strcpy)
+0001:00000cf1  strcpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(memicmp)
+0001:00000d10  memicmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(findnext)
+0001:00000d5b  _findnext_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(chdir)
+0001:00000d79  chdir_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(exit)
+0001:00000d9a  __null_int23_exit_
+0001:00000d9b  exit_
+0001:00000dbe+ _exit_
+0002:000004d0  ___int23_exit
+0002:000004d4  ___FPE_handler_exit
+Module: E:\WATCOM\lib386\dos\clib3r.lib(getdrive)
+0001:00000dd4  _getdrive_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(strupr)
+0001:00000de5  strupr_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dosdrive)
+0001:00000e04  _dos_getdrive_
+0001:00000e18  _dos_setdrive_
+Module: E:\WATCOM\lib386\dos\graph.lib(TEXTCOLr)
+0001:00000e2c+ _gettextcolor_
+0001:00000e5d  _settextcolor_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cprintf)
+0001:00000ec0* vcprintf_
+0001:00000ed5  cprintf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cstart)
+0001:00000003* ___begtext
+0002:00000000* __nullarea
+0002:000004d8* __GDAptr
+0002:000004dc* __D16Infoseg
+0002:000004de  __x386_zero_base_selector
+0001:00000efc  _cstart_
+0001:0000118b  __exit_
+0001:0000118d  __do_exit_with_msg__
+0001:000011c8  __GETDS
+0001:000011c8  ___GETDSStart_
+0001:000011d3  ___GETDSEnd_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(argcv)
+0002:000082b8  __argc
+0002:000082bc  __argv
+0002:000082c0  ___argc
+0002:000082c4  ___argv
+Module: E:\WATCOM\lib386\dos\clib3r.lib(xmsg)
+0001:000011d3* __exit_with_msg_
+0001:000011d8  __fatal_runtime_error_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(crwdata)
+0002:000004f0  __psp
+0002:0000051b  __osmajor
+0002:0000051c  __osminor
+0002:00000512  __Extender
+0002:00000513  __ExtenderSubtype
+0002:00000514  __X32VM
+0002:000004f4* __x386_stacklow
+0002:000004e8  __LpCmdLine
+0002:000004ec  __LpPgmName
+0002:000004e0  __dynend
+0002:000004e4  __curbrk
+0002:000004f4  __STACKLOW
+0002:000004f8  __STACKTOP
+0002:000004fc  __ASTACKSIZ
+0002:00000500  __ASTACKPTR
+0002:00000504* __cbyte
+0002:00000508* __cbyte2
+0002:0000050c  __child
+0002:00000515  __Envptr
+0002:00000519  __Envseg
+0002:00000510  __no87
+0002:0000051d  __FPE_handler
+0002:0000051d  ___FPE_handler
+Module: E:\WATCOM\lib386\dos\clib3r.lib(seterrno)
+0001:000011f6  __set_errno_
+0001:00001202* __set_EDOM_
+0001:00001209* __set_ERANGE_
+0001:00001210* __set_EINVAL_
+0001:00001220  __set_doserrno_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(nmalloc)
+0001:0000122c  _nmalloc_
+0001:0000122c  malloc_
+0002:00000524  ___nheapbeg
+0002:00000528  ___MiniHeapRover
+0002:0000052c  ___LargestSizeB4MiniHeapRover
+Module: E:\WATCOM\lib386\dos\clib3r.lib(strncpy)
+0001:0000130d  strncpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(vsprintf)
+0001:00001345  vsprintf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(iob)
+0002:00000530  ___iob
+0002:00000738  ___tmpfnext
+0002:00000739  __fmode
+0002:000082c8  ___OpenStreams
+0002:000082cc  ___ClosedStreams
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fprtf)
+0001:0000136b  __fprtf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(environ)
+0002:000082d0  ___env_mask
+0002:000082d4  _environ
+0002:000082d8* __wenviron
+Module: E:\WATCOM\lib386\dos\clib3r.lib(spve)
+0001:00001462  spawnve_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(__stos)
+0001:00001780  __STOSB
+0001:000017b7* __STOSD
+Module: E:\WATCOM\lib386\dos\clib3r.lib(iomode)
+0001:00001823  __IOMode_
+0001:00001878  __SetIOMode_
+0002:00000740  ___NFiles
+0002:00000744+ ___init_mode
+0002:00000794+ __iomode
+Module: E:\WATCOM\lib386\dos\clib3r.lib(isatt)
+0001:00001899  isatty_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dosret)
+0001:000018b7  _dosret0_
+0001:000018be  _dosretax_
+0001:000018c2  __set_errno_dos_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(umaskval)
+0002:000007ac  ___umaskval
+Module: E:\WATCOM\lib386\dos\clib3r.lib(unlnk)
+0001:00001926  unlink_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(lseek)
+0001:00001947  lseek_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(_clse)
+0001:000019ac  __close_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dosfind)
+0001:000019e2  _dos_findfirst_
+0001:000019ff  _dos_findnext_
+0001:00001a1b* _dos_findclose_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(nfree)
+0001:00001a64  _nfree_
+0001:00001a64  free_
+0002:000082dc  ___MiniHeapFreeRover
+Module: E:\WATCOM\lib386\dos\clib3r.lib(filtmcvt)
+0001:00001b5f  __dos_filetime_cvt_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(initrtns)
+0001:00001bfb  __InitRtns
+0001:00001c47  __FiniRtns
+Module: E:\WATCOM\lib386\dos\graph.lib(GLOBALr)
+0002:000082e0  __Screen
+0002:000082ec* __SetVGAPage
+0002:000082f0  __TextPos
+0002:000082f4  __ConfigBuffer
+0002:0000832e* __DBCSPairs
+0002:00008338* __SVGAType
+0002:0000833a* __StackSeg
+0002:0000833c* __DefMode
+0002:0000833e  __CursorShape
+0002:00008340* __DefTextRows
+0002:00008342* __Tx_Col_Max
+0002:00008344* __Tx_Col_Min
+0002:000007b0* __StartUp
+0002:000007b1  __GrMode
+0002:000007b2  __ErrorStatus
+0002:000007b4* __CurrPos
+0002:000007b8* __LogOrg
+0002:000007bc* __Clipping
+0002:000007bd  __CharAttr
+0002:000007be* __Wrap
+0002:000007c0  __CursState
+0002:000007c2  __GrCursor
+0002:000007c4  __CurrActivePage
+0002:000007c6* __CurrVisualPage
+0002:000007c8* __CurrBkColor
+0002:000007cc  __CurrColor
+0002:000007ce* __Palette
+0002:000007d0* __FillMask
+0002:000007d8* __DefMask
+0002:000007e0* __HaveMask
+0002:000007e1* __Transparent
+0002:000007e3* __PaRf_x
+0002:000007e5* __PaRf_y
+0002:000007e7  __LineStyle
+0002:000007e9* __StyleWrap
+0002:000007eb  __PlotAct
+0002:000007ed* __TextSettings
+0002:000007fd* __CurrFont
+0002:00000801* __ArcInfo
+0002:00000821* __CurrPos_w
+0002:00000831* __Window
+0002:00000843  __BiosSeg
+0002:00000845* __MonoSeg
+0002:00000847* __CgaSeg
+0002:00000849* __EgaSeg
+0002:0000084b* __RomSeg
+0002:0000084d  __BiosOff
+0002:00000851* __MonoOff
+0002:00000855* __CgaOff
+0002:00000859* __EgaOff
+0002:0000085d* __RomOff
+0002:00000861* __CurrState
+0002:00008346* __Tx_Row_Max
+0002:00008348* __Tx_Row_Min
+0002:0000834a* __IsDBCS
+0002:0000834b* __VGAPage
+0002:0000834c* __VGAGran
+Module: E:\WATCOM\lib386\dos\graph.lib(CURSORr)
+0001:00001c98  _CursorOn_
+0001:00001cc6  _CursorOff_
+Module: E:\WATCOM\lib386\dos\graph.lib(DEVUTILSr)
+0001:00001df3  _GraphMode_
+0001:00001e17* _GrProlog_
+0001:00001e3b  _GrEpilog_
+0001:00001e4a* _InitDevice_
+0001:00001e56* _FiniDevice_
+0001:00001e5f  _StartDevice_
+0001:00001e68  _ResetDevice_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(putch)
+0001:00001e71  putch_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(prtf)
+0001:00001e80  __prtf_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cmain386)
+0001:00002b07  __CMain
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dosseg)
+0000:00001234  __DOSseg__
+Module: E:\WATCOM\lib386\dos\clib3r.lib(initargv)
+0001:00002b64  __Init_Argv_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(enterdb)
+0001:00002d43  __EnterWVIDEO_
+0002:00000868+ ___WD_Present
+Module: E:\WATCOM\lib386\dos\clib3r.lib(errno)
+0001:00002d69  __get_errno_ptr_
+0001:00002d6f  __get_doserrno_ptr_
+0002:00008350  _errno
+0002:00008354+ __doserrno
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mem)
+0001:00002d80  __MemAllocator
+0001:00002e30  __MemFree
+Module: E:\WATCOM\lib386\dos\clib3r.lib(grownear)
+0001:00002fcb+ __FreeDPMIBlocks_
+0001:00003027* __ReAllocDPMIBlock_
+0001:00003192+ __LastFree_
+0001:0000335f  __ExpandDGROUP_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(nmemneed)
+0001:00003520  __nmemneed_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(heapmod)
+0002:00008360  ___nheap_clean
+0002:00008361* ___fheap_clean
+Module: E:\WATCOM\lib386\dos\clib3r.lib(initfile)
+0001:00003523  __InitFiles_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(ioexit)
+0001:000035b5  __full_io_exit_
+0001:000035c1* fcloseall_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fputc)
+0001:0000361e  fputc_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(ioalloc)
+0001:000036e1  __ioalloc_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(flush)
+0001:00003768  __flush_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(setenvp)
+0001:0000386b  __setenvp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cenvarg)
+0001:0000394e  __cenvarg_
+0001:00003a86  __ccmdline_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dospawn)
+0001:00003ad9  __dospawn
+Module: E:\WATCOM\lib386\dos\clib3r.lib(stack386)
+0001:00003ba7  stackavail_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(split2)
+0001:00003c02  _splitpath2_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(save8087)
+0002:00000894  ___Save8087
+0002:00000898  ___Rest8087
+Module: E:\WATCOM\lib386\dos\clib3r.lib(makepath)
+0001:00003d17  _makepath_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(stricmp)
+0001:00003e50  stricmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(_slashc)
+0001:00003e8b  __Slash_C_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(getenv)
+0001:00003eb1  getenv_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(doserror)
+0001:00003f0c  __doserror_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mktime)
+0001:00003f1f  mktime_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(sgdef086)
+0002:000019f2  __Start_XI
+0002:00001a28  __End_XI
+0002:00001a28  __Start_YI
+0002:00001a34  __End_YI
+Module: E:\WATCOM\lib386\dos\graph.lib(std)
+0002:0000089c  __StdFont
+Module: E:\WATCOM\lib386\dos\graph.lib(PLOTACTNr)
+0001:000040be+ _getplotaction_
+0001:000040ea  _setplotaction_
+Module: E:\WATCOM\lib386\dos\graph.lib(L1LINEr)
+0001:0000413b  _L1SLine_
+0001:0000417c* _L1Line_
+Module: E:\WATCOM\lib386\dos\graph.lib(COLORr)
+0001:000042f9* _getcolor_
+0001:00004300  _setcolor_
+0001:0000431e+ _L2setcolor_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(wctomb)
+0001:0000433c  wctomb_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(itoa)
+0001:00004368+ utoa_
+0001:000043b1  itoa_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(noefgfmt)
+0002:000012ec  ___EFG_printf
+0002:000012f0* ___EFG_scanf
+Module: E:\WATCOM\lib386\dos\clib3r.lib(lltoa)
+0001:000043de  __clib_ulltoa_
+0001:00004475* __clib_lltoa_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(ltoa)
+0001:000044cb  ultoa_
+0001:00004514* ltoa_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbisdbcs)
+0002:00008364  ___IsDBCS
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbislead)
+0001:0000452f* _ismbblead_
+0002:00008368  ___MBCSIsTable
+Module: E:\WATCOM\lib386\dos\clib3r.lib(toupper)
+0001:00004544  toupper_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cinit)
+0001:00004552  __CommonInit_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(___argc)
+0002:0000846c  ____Argc
+0002:00008470  ____Argv
+Module: E:\WATCOM\lib386\dos\clib3r.lib(histsplt)
+0002:00008474  ___historical_splitparms
+Module: E:\WATCOM\lib386\dos\clib3r.lib(minreal)
+0002:00008478  ___minreal
+Module: E:\WATCOM\lib386\dos\clib3r.lib(heapen)
+0001:000045ad* _heapenable_
+0002:00001344  ___heap_enabled
+Module: E:\WATCOM\lib386\dos\clib3r.lib(sbrk386)
+0001:000045bd* sbrk_
+0001:0000467d  __brk_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(amblksiz)
+0002:00001348  __amblksiz
+Module: E:\WATCOM\lib386\dos\clib3r.lib(allocfp)
+0001:00004742  __allocfp_
+0001:000047eb  __freefp_
+0001:00004824  __purgefp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fclose)
+0001:00004842  fclose_
+0001:0000486f  __shutdown_stream_
+0001:00004890  __MkTmpFile_
+0001:0000493a  __doclose_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(chktty)
+0001:000049d8  __chktty_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(qwrit)
+0001:00004a09  __qwrite_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fsync)
+0001:00004a7d  fsync_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsnccnt)
+0001:00004a82  _mbsnccnt_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsncpy)
+0001:00004aae  _mbsncpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsnbcnt)
+0001:00004ace  _mbsnbcnt_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsinc)
+0001:00004b25  _mbsinc_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsnextc)
+0001:00004b52  _mbsnextc_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbconv)
+0001:00004b8d  _mbvtop_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbclen)
+0001:00004ba7  _mbclen_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsdec)
+0001:00004bd2  _mbsdec_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsnicmp)
+0001:00004c47  _mbsnicmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(timeutil)
+0001:00004cb9  __leapyear_
+0001:00004e13  __isindst_
+0002:00000398  ___diyr
+0002:000003b2  ___dilyr
+Module: E:\WATCOM\lib386\dos\clib3r.lib(gmtime)
+0001:000050f2  __brktime_
+0001:00005207+ _gmtime_
+0001:00005225* gmtime_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(tzset)
+0002:0000134c  ___start_dst
+0002:00001370  ___end_dst
+0002:00001496  _tzname
+0002:0000149e  _timezone
+0002:000014a2+ _daylight
+0002:000014a6  ___dst_adjust
+0001:00005232* __DontCacheOSTZ_
+0001:0000524c* __CacheOSTZ_
+0001:00005289  tzset_
+0001:00005297* __parse_tz_
+Module: E:\WATCOM\lib386\dos\graph.lib(L1CLIPr)
+0001:000055bf+ _L1OutCode_
+0001:00005666  _L0LineClip_
+0001:00005801* _L0BlockClip_
+Module: E:\WATCOM\lib386\dos\graph.lib(L0DRWLINr)
+0001:0000587e  _L0DrawLine_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(i8d)
+0001:00005a3c* __I8D
+0001:00005a91  __U8D
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbinit)
+0001:00005b1f  __mbinit_
+0001:00005c66+ dos_get_dbcs_lead_table_
+0001:00005d68+ dos_get_code_page_
+0002:000014b0  ___MBCodePage
+Module: E:\WATCOM\lib386\dos\clib3r.lib(sigsy)
+0001:00005fda  __DPMI_hosted_
+0001:00006065  __restore_int23_
+0001:0000625a  __restore_int_ctrl_break_
+0001:0000627b  __grab_int23_
+0001:000063c3  __grab_int_ctrl_break_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(gtpid)
+0001:00006534  getpid_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(tmpfl)
+0001:0000653a* tmpfile_
+0001:0000662d  __GetTmpPath_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(ftell)
+0001:000066f5  ftell_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(dosfile)
+0001:00006738* _dos_close_
+0001:00006747  _dos_commit_
+0001:00006757* _dos_open_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbterm)
+0001:00006766  _mbterm_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsnbcpy)
+0001:000067a2  _mbsnbcpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbcicmp)
+0001:0000683d  _mbcicmp_
+Module: E:\WATCOM\lib386\dos\graph.lib(GSTKLOWr)
+0001:00006894  _GetStackLow_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(intr)
+0001:0000689a  intr_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(inirmsel)
+0002:000088a0  __ExtenderRealModeSelector
+Module: E:\WATCOM\lib386\dos\clib3r.lib(signl)
+0001:000069a6+ __sigabort_
+0001:000069b0  __sigfpe_handler_
+0001:000069e7* signal_
+0001:00006ac2  raise_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(chainint)
+0001:00006b76  _chain_intr_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(d_setvec)
+0001:00006b8f  _dos_setvect_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(nonibm)
+0001:00006bba+ __is_nonIBM_
+0002:000015a8  ___NonIBM
+Module: E:\WATCOM\lib386\dos\clib3r.lib(d_getvec)
+0001:00006c12  _dos_getvect_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(accss)
+0001:00006c42  access_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fopen)
+0001:00006c7d+ __open_flags_
+0001:00006e74+ _fsopen_
+0001:00006eb8  fopen_
+0001:00006f2a* freopen_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(renam)
+0001:00006f7b  rename_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fullpath)
+0001:00006fa9  _fullpath_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fflush)
+0001:00007278  fflush_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(tell)
+0001:00007288  tell_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbccpy)
+0001:00007299  _mbccpy_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbsupr)
+0001:000072ca  _mbsupr_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbccmp)
+0001:00007319  _mbccmp_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(int386xa)
+0001:00007372* __int386x_
+0001:000073cf  _DoINTR_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(abort)
+0001:00007750* abort_
+0001:00007756  __terminate_
+0002:000015ac  ___abort
+Module: E:\WATCOM\lib386\dos\clib3r.lib(cntrl87)
+0001:00007768  _control87_
+Module: E:\WATCOM\lib386\math387r.lib(grabfpe)
+0001:000077b4  __grab_fpe_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(comtflag)
+0001:000077b9* __set_commode_
+0002:000015b0  __commode
+Module: E:\WATCOM\lib386\dos\clib3r.lib(tolower)
+0001:000077c4  tolower_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fseek)
+0001:00007827  fseek_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(istable)
+0002:000015b4  __IsTable
+Module: E:\WATCOM\lib386\dos\clib3r.lib(flushall)
+0001:00007936  flushall_
+0001:0000793b* __flushall_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbcupper)
+0001:0000796a  _mbctoupper_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(01h)
+0002:000016b8  __8087
+0002:000016b9  __real87
+Module: E:\WATCOM\lib386\dos\clib3r.lib(grabfp87)
+0001:00007a00  __GrabFP87_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbdtoupp)
+0001:00007a7c  _mbdtoupper_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(chk8087)
+0001:00007a98+ __init_8087_
+0001:00007ac9* _fpreset_
+0001:00007ad3  __chk8087_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpe387)
+0002:000016bc  ___PMSeg
+0002:000016be  ___PMAddr
+0002:000016c2  ___RMAddr
+0001:00007b18  __Init_FPE_handler_
+0001:00007b75  __Fini_FPE_handler_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpeinth)
+0001:00007bd2  __Enable_FPE_
+0001:00007be7  __FPEHandler_
+0001:00007be7  ___FPEHandlerStart_
+0001:00007bf4  __FPE2Handler_
+0001:00007cf7  ___FPEHandlerEnd_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(ismbdlow)
+0001:00007e2f  _ismbdlower_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(8087cw)
+0002:000018e4  __8087cw
+Module: E:\WATCOM\lib386\dos\clib3r.lib(init8087)
+0001:00007e72  __init_80x87
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpephar)
+0001:00007e9a  __Phar_hook_init_
+0001:00007f5d  __Phar_hook_fini_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpedos4g)
+0001:00007f8a  __DOS4G_hook_init_
+0001:00007fb7  __DOS4G_hook_fini_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpeergo)
+0001:00007fd0  __Ergo_hook_init_
+0001:0000800e  __Ergo_hook_fini_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpeintel)
+0001:00008028  __Intel_hook_init_
+0001:00008080  __Intel_hook_fini_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbislegl)
+0001:00008081  _ismbclegal_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(fpeint)
+0002:000018e8  ___FPE_int
+0002:000018e9  ___IRQ_num
+0002:000018ea  ___IRQ_int
+0002:000018eb  ___MST_pic
+0002:000018ec+ ___SLV_pic
+Module: E:\WATCOM\lib386\dos\clib3r.lib(mbistrai)
+0001:0000811f  _ismbbtrail_
+Module: E:\WATCOM\lib386\dos\clib3r.lib(isktable)
+0002:000018f0  __IsKTable
+
+
+                        +----------------------+
+                        |   Imported Symbols   |
+                        +----------------------+
+
+Symbol                              Module
+======                              ======
+
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+E:\WATCOM\lib386\dos\graph.lib
+E:\WATCOM\lib386\dos\clib3r.lib
+E:\WATCOM\lib386\math387r.lib
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  1000 (4096.)
+Memory size:  00011a04 (72196.)
+Entry point address: 0001:00000efc
+Link time: 00:00.88

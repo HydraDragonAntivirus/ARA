@@ -1,0 +1,8 @@
+[FILE]
+  "TEMIZLE.EXE","TEM.EXE"
+  "GENERIC.DRV","GENERIC.DRV", chrunch
+
+[START]
+  "TEM.EXE","" $CMD ""
+
+[END]

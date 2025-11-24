@@ -1,0 +1,13 @@
+@echo Dosyalar C: sÅrÅcÅnÅze kuruluyor...LÅtfen bekleyiniz...
+@c:
+@md \ara
+@cd \ara
+@copy a:\backup\*.* 
+@md \fprot
+@cd \fprot
+@copy a:\fprot\*.*
+@cd \
+@a:\patch.exe
+@cd \ara
+@echo Kurulum tamamlandi. 
+

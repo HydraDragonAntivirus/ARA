@@ -1,0 +1,8 @@
+[FILE]
+  "ARABOOT.EXE","BOOT.EXE"
+  "DATA.DAT","ARABOOT.DAT"
+
+[START]
+  "BOOT.EXE","" $CMD ""
+
+[END]

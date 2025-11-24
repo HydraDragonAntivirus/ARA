@@ -1,0 +1,14 @@
+!define BLANK ""
+e:\ara\aramakro.obj : e:\ara\aramakro.c .AUTODEPEND
+ @e:
+ cd e:\ara
+ *wcc386 aramakro.c -i=E:\WATCOM\h -w4 -e25 -zq -od -d2 -5r -bt=dos -mf
+
+e:\ara\aramakro.exe : e:\ara\aramakro.obj .AUTODEPEND
+ @e:
+ cd e:\ara
+ @%write aramakro.lk1 FIL aramakro.obj
+ @%append aramakro.lk1 
+ *wlink name aramakro d all SYS dos4g op m op maxe=25 op q op symf @aramakro&
+.lk1
+

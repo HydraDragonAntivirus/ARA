@@ -1,0 +1,7 @@
+ARA dos-exit codes:
+-------------------
+0: Ctrl-Break
+1: Normal
+3: Virus var
+4: Supheli dosya var
+-------------------

@@ -1,0 +1,370 @@
+<Application>
+[<<]<ARA>
+[>>]<Menubar>
+Ana Pencere
+ Bu pencere programn ana penceresi olup
+ btn iŸlemler buradan kontrol edilir.
+
+ Bu pencerede kontrol [..Men Satr]<Menubar> ile sa§lanr.
+; -----------------------------------------
+<ARA>
+[>>]<Application>
+ARA Program
+ ARA Trkiye' de bulunan virslerle mcadele etmek i‡in yazlmŸ bir
+ programdr.
+
+ Her ne kadar programn tasarm ve denenmesi srasnda mmkn olan
+ her Ÿart dŸnldyse de programn kullanmndan do§acak her hangi
+ bir zarar karŸsnda programn yazar hi‡bir Ÿekilde sorumlu
+ tutulamaz.
+
+ Program kullanrsanz yukardaki Ÿart otomatik olarak kabul etmiŸ
+ saylrsnz.
+; -----------------------------------------
+<controlbox>
+[>>]<minbox>
+Kontrol Kutusu
+ Programda bulunan pencerelerin sol st k”Ÿesinde
+ bulunan (ğ) iŸaretine bir klik yaparak pencere
+ ile ilgili kontrol mensn g”rebilir ya da iki
+ klik yaparak pencereyi kapatabilirsiniz.
+; -----------------------------------------
+<minbox>
+[<<]<controlbox>
+[>>]<maxbox>
+Minimize Kutusu
+ Pencerenizin sa§ st k”Ÿesindeki () iŸaretine klik
+ yaparak pencerenin boyutunu minimize edebilirsiniz.
+; -----------------------------------------
+<maxbox>
+[<<]<minbox>
+[>>]<sizebox>
+Maximize Kutusu
+ Pencerenizin sa§ st k”Ÿesindeki () iŸaretine klik
+ yaparak pencerenin boyutunu maksimize edebilirsiniz.
+; -----------------------------------------
+<sizebox>
+[<<]<maxbox>
+Resize Kutusu
+ Pencerenin sa§ alt k”Ÿesini tutup ‡ekmek sureti
+ ile pencere boyunu istedi§iniz gibi ayarlamanz
+ mmkn.
+; -----------------------------------------
+<Menubar>
+[<<]<application>
+[>>]<Pulldowns>
+Men Satr
+ Men satrna ge‡mek i‡in:
+  1. F10 tuŸuna basn ya da
+  2. Alt tuŸuna basn ve brakn ya da
+  3. Alt ile birlikte gerekli men tuŸuna
+     basarak pulldown meny ‡alŸtrn ya da
+  4. Men satrna klikleyin ve istedi§iniz
+     menye buradan klikleyerek meny pull
+     down yapn.
+
+ Men satrndan ayrlmak i‡in:
+  1. Esc tuŸuna basn ya da
+  2. Alt tuŸuna basn ve brakn.
+; -----------------------------------------
+<Pulldowns>
+[<<]<menubar>
+[>>]<ID_OPEN>
+Pull-down Menleri
+ Pull-down menlerindeki komutlar sayesinde
+ programn ‡alŸtrlmas sa§lanr. Bu komutlara
+ [..Men Satr]<menubar>ndan ulaŸabilirsiniz.
+; -----------------------------------------
+<HelpHelp>
+[>>]<ID_ABOUT>
+Yardm i‡in yardm
+ARA'nn Yardm Sistemi Hakknda
+-------------------------------
+ ARA'nn yardm sistemine 3 yolla ulaŸabilirsiniz:
+
+ 1. [..Yardm]<Help> mensndeki komutlar ‡alŸtrarak.
+ 2. F1 tuŸuna basarak.
+ 3. Dialog penceresinde F1 tuŸuna basarak.
+
+Text duyarl Yardm (F1)
+------------------------
+ F1 tuŸu ile o anda programn neresinde iseniz
+ o ksmla ilgili yardm alabilirsiniz.
+
+Yardm TuŸu
+------------
+ Bir dialog penceresindeki Yardm tuŸu size o pencereyi
+ ni‡in kullanaca§nz hakknda bilgiler verir.
+ Bu pencerede F1 tuŸuna basarsanz pencere i‡indeki
+ konumunuzla ilgili yardm alrsnz.
+
+Di§er Yardm Pencerelerine Ge‡me
+--------------------------------
+ Bir yardm penceresi baŸka baŸlklara ge‡menizi de
+ sa§lar. Mesela:
+
+    [..Yardm]<Help>
+
+ Ÿeklinde aydnlanmŸ bir kelimeye ‡ift klikleyerek
+ ya da TAB tuŸu ile ilerleyip Enter tuŸuna basarak
+ o baŸlkla ilgili yardma ge‡ebilirsiniz.
+
+
+Yardm Pencerelerindeki TuŸlar
+-------------------------------
+ Her yardm penceresinde d”rt tuŸ bulunmaktadr:
+
+  Kapat  Pencereyi kapar ve yardm sisteminden ‡kar.
+
+  Geri   Bir ”nceki yardm penceresine gider.
+
+  ™nce   Bir ”nceki konuya gider.
+
+  Sonra  Bir sonraki konuya gider.
+
+Yardm Sisteminden €kmak
+--------------------------
+ AŸa§daki d”rt yoldan birisini kullanabilirsiniz:
+
+  1. Esc tuŸuna basarak.
+  2. Kapat tuŸuna basarak.
+  3. Pencerenin Kontrol Kutusuna ‡ift klikleyerek.
+  4. Pencerenin [..Kontrol Kutusu]<controlbox>na tek klik yaptktan
+     sonra kapat se‡erek.
+; -----------------------------------------
+<ID_OPEN>
+[<<]<Pulldowns>
+[>>]<Dialog>
+Hedef Se‡imi
+ Bu komut ile programn nereyi taramas gerekti§ini
+ belirtirsiniz. Dialog penceresinde istedi§iniz src
+ ve dizini ‡ift klik ile se‡tikten sonra Tamam tuŸuna
+ basarak iŸlemi tamamlarsnz.
+; -----------------------------------------
+<ID_START>
+[<<]<Dialog>
+[>>]<ID_TUNNEL>
+Aramaya BaŸlama
+ Bu komut ile se‡ilen hedef b”lgesinde virs aramas
+ baŸlar. ARAma sonlanmadan kesmek isterseniz ESC
+ tuŸunu basl tutun.
+; -----------------------------------------
+<ID_TUNNEL>
+[<<]<ID_START>
+[>>]<ID_DOS>
+Tunneling
+ Bu komut ARA'nn tunneling sistemini kullanp kullanmad§n
+ g”sterir. E§er tunneling kullanlrsa, ARA hafzada aktif olan
+ virsleri ge‡ip sisteme do§rudan ulaŸabilir. Bu sayede olas
+ virs yaylmalar ”nlendi§i gibi aktif olan stealth virslerde
+ yakalanabilir hale gelmektedir.
+
+ Tunneling iŸlemi yalnz Ms-Dos iŸletim sistemi i‡in anlamldr.
+ Bu yzden program Win95 benzeri bir iŸletim sistemi alglad§nda
+ otomatik olarak bunu kapatacaktr.
+; -----------------------------------------
+<ID_DOS>
+[<<]<ID_TUNNEL>
+[>>]<ID_EXIT>
+DOS Shell
+ Bu komut ile ge‡ici olarak DOS komut satrna geri
+ d”nebilir ve daha sonra EXIT komutu ile tekrar
+ programa kald§nz yerden devam edebilirsiniz.
+; -----------------------------------------
+<ID_EXIT>
+[<<]<ID_DOS>
+[>>]<ID_OZET>
+€kŸ Komutu
+ Bu komut ile programdan ‡karsnz.
+; -----------------------------------------
+<ID_INFARA>
+[<<]<ID_KAYDET>
+[>>]<ID_INFYAZAR>
+Ara Bilgi Komutu
+ Bu komut ile ARA program hakknda baz bilgiler
+ ”§renebilirsiniz.
+; -----------------------------------------
+<ID_INFYAZAR>
+[<<]<ID_INFARA>
+[>>]<ID_INFPAY>
+Yazar Bilgi Komutu
+ Bu komut ile ARA'nn yazar ( yani ben ) hakknda
+ bilmedi§iniz baz Ÿeyler ”§renebilirsiniz :)
+; -----------------------------------------
+<ID_INFPAY>
+[<<]<ID_INFYAZAR>
+[>>]<ID_INFCONT>
+™deme Bilgi Komutu
+ Bu komut ile ARA'ya lisansl kullanc olmak i‡in nasl bana
+ para yollayaca§nz konusundaki bilgilere ulaŸabilirsiniz.
+; -----------------------------------------
+<ID_INFCONT>
+[<<]<ID_INFYAZAR>
+[>>]<ID_HABER>
+TeŸekkr Bilgi Komutu
+ Bu komut ile ARA'ya katks bulunan insanlarn isimlerini
+ g”rebilirsiniz.
+; -----------------------------------------
+<ID_HABER>
+[<<]<ID_INFCONT>
+[>>]<ID_HELPHELP>
+Haber Bilgi Komutu
+ Bu komut ile Blent EREN tarafndan ‡karlan di§er
+ programlar hakknda son bilgileri alabilirsiniz.
+; -----------------------------------------
+<ID_HELPHELP>
+[<<]<ID_HABER>
+[>>]<ID_ABOUT>
+Ara'nn Yardm Sistemi
+ Bu komut ile ARA'nn yardm sistemini nasl
+ kullanabilece§inizi ”§renebilirsiniz.
+; -----------------------------------------
+<ID_ABOUT>
+[<<]<ID_HELPHELP>
+Bu ne? Komutu
+ Bu komut ARA hakknda en son bilgileri i‡erir.
+; -----------------------------------------
+<ID_OZET>
+[<<]<ID_EXIT>
+[>>]<ID_SIL>
+Rapor Komutu
+ Bu komut ile ARA'nn her taramadan sonra size detayl
+ rapor verip vermemesini toggle edersiniz. E§er komut
+ iŸaretlenmiŸse ARA her taramadan sonra size bir rapor
+ sunar. Bu raporun ge‡ici olarak kaydedilmesi i‡in
+ DOS'un TEMP dizini kullanlr. E§er bu set edilmemiŸse
+ C: srcsnn ROOT dizini kullanlr.
+
+ NOT1: Bu se‡enek ARAma hzn olduk‡a dŸrmektedir.
+ NOT2: Rapor penceresini ya CTRL-F4 ile ya da ALT-SPACE
+       ile kapatabilirsiniz.
+; -----------------------------------------
+<ID_SIL>
+[<<]<ID_OZET>
+[>>]<ID_CRC>
+Sil Komutu
+ Bu komut ile ARA'ya buldu§u virsl dosyalar silmesi
+ emrini vermiŸ olursunuz.
+ 
+ D˜KKAT:
+ Bu komut virsl dosyalar temizlemez, siler. Temizlik
+ i‡in temizle.exe programn ‡alŸtrn.
+; -----------------------------------------
+<ID_CRC>
+[<<]<ID_SIL>
+[>>]<ID_ADDCRC>
+CRC Mens
+ Buradaki se‡enekler ile sisteminizdeki dosyalarn CRC
+ bilgilerini kaydebilir ve sonra virs taramalarnzda
+ bunu da kullabilirsiniz.
+
+ CRC dosyalar i‡inde di§er dosyalarn uzunluklar ve
+ baŸlang‡ adresleri tutulur. B”yle bilgileri kaydedilmiŸ
+ bir dosyaya virs bulaŸt§nda bu de§erleri de§iŸtirir.
+ E§er taramada CRC'de kullanrsanz ARA bulaŸan virs
+ tanmasa bile de§iŸikli§i fark edip sizi uyaracaktr.
+ Daha sonra eski bilgileri kullanarak dosyay generic
+ olarak temizlemekte mmkn hale gelecektir (dosya ze-
+ rine yazp dosyay onarlamaz Ÿekilde bozan virsler
+ hari‡). Sonu‡ta e§er do§ru kullanlrsa CRC y”ntemi bi-
+ linen ve bilinmeyen virslere karŸ olduk‡a etkili bir
+ y”ntemdir. Yalnz programn bu ”zelli§ini kullanmadan
+ ”nce Ÿunlara dikkat etmelisiniz:
+
+ 1- Yeni CRC datalar oluŸturmadan ”nce mutlaka sistemi-
+ nizi temiz bir disketle a‡mŸ ve program ”yle ‡alŸtr-
+ mŸ olun.
+ 2- CRC y”ntemi ile temizleme yapmadan ”nce yine sistem
+ temiz bir disketle a‡lmal. B”ylece [..stealth]<stealth> virsleri
+ aktif yapmamŸ olursunuz.
+ 3- Yalnz virsler dosyalar de§iŸtirmez. Mesela EXE/COM
+ skŸtrma programlarda dosyalar benzer Ÿekilde de§iŸ-
+ tirir. O yzden e§er virsten Ÿpheleniyorsanz ilk ”nce
+ bir dosyay temizleyip dikkatlice test edin. Sonra di§er
+ dosyalara ge‡in. Ama sakn acele etmeyin. €o§u zaman vi-
+ rslerden ‡ok acele ve panikle yaplan iŸlemler sisteme
+ zarar vermektedir.
+ 4- Eski CRC bilgileri ile iŸlem yapmayn. E§er sistemize
+ ‡ok dosya girip ‡kyorsa haftada bir, yoksa ayda bir bu
+ bilgileri yenileyin.
+ 5- Yukarda yazlanlar iyice anlamadan temizleme yapma-
+ yn. Program do§ru kullanld§nda hi‡bir zarar yoktur.
+ YanlŸ kullanmlardan do§acak zararlar karŸsnda progra-
+ mn yazar hi‡bir Ÿekilde sorumlu tutulamaz. Program
+ kullanrsanz bu Ÿart kabul etmiŸ olursunuz.
+; -----------------------------------------
+<ID_ADDCRC>
+[<<]<ID_CRC>
+[>>]<ID_CHKCRC>
+CRC Datalar OluŸturma
+ Bir ”nceki b”lmde bahsedildi§i gibi, bu datalar ile
+ sisteminizi bilinen ya da bilinmeyen virslere karŸ
+ taratabilir ve bunlar temizleyebilirsiniz.
+
+ Bu se‡enek a‡lrsa, her dizin i‡inde gizli bir dosya
+ oluŸturulacak(eski CRC dosyalar varsa bunlar silinip
+ zerine yazlacak) ve bunun i‡ine dizindeki di§er dos-
+ yalarn kurtarma ve tarama bilgileri kaydedilecektir.
+; -----------------------------------------
+<ID_CHKCRC>
+[<<]<ID_ADDCRC>
+[>>]<ID_REMOVECRC>
+Virs ARAmalarnda CRC kullanm
+ Bu se‡enek a‡lrsa, e§er CRC dosyalar bulunursa
+ ARAmada bunlarda kullanlr.
+
+ CRC dosyalarnn i‡indeki bilgiler bilinen ve bilinme-
+ yen virslerin yakalanp temizlenmesinde kullanlr.
+ Daha fazla detay i‡in ltfen [..CRC Mens]<ID_CRC>ne bakn.
+
+ Not: Bu se‡ene§i kapatarak tarama hzn biraz daha
+ arttrabilirsiniz.
+; -----------------------------------------
+<ID_REMOVECRC>
+[<<]<ID_CHKCRC>
+[>>]<ID_KAYDET>
+CRC Datalarn Silme
+ Bu se‡ene§i a‡arak ARAma srasnda sistemde bulunan
+ CRC dosyalarn silebilirsiniz. Daha fazla ayrnt
+ i‡in ltfen
+ [..CRC Mens]<ID_CRC> ve
+ [..CRC Datalar OluŸturma]<ID_ADDCRC>
+ baŸlklarna baknz.
+; -----------------------------------------
+<ID_KAYDET>
+[<<]<ID_REMOVECRC>
+[>>]<ID_INFARA>
+Ayarlar Kaydetme
+ Bu se‡enek ile yapt§nz ayar de§iŸikliklerini
+ kaydedebilir ve b”ylece her seferinde tekrar
+ ayarlamak zorunda kalmazsnz.
+; -----------------------------------------
+<Dialog>
+[<<]<ID_OPEN>
+[>>]<ID_START>
+Dialog Penceresi
+ Bu pencerede src ve dizini se‡mek i‡in zerlerine
+ gidip ‡ift klik yapmanz gerekli. Bunu yapmadan hedef
+ src ve dizin se‡ilmemiŸ oluyor. Ondan sonra Tamam
+ tuŸuna basarak pencereyi kapayabilirsiniz.
+
+ ™nemli Not: Bu pencereye ilk geldi§inizde ARA prog-
+ ramn hangi src ve dizinden ‡alŸtrdysanz
+ oras g”zkmektedir. Ekranda dizinler penceresinde
+ e§er .. iŸareti g”zkyorsa bunu se‡erek bir ”nceki
+ dizine ge‡ebilirsiniz. B”yle adm adm geriye giderek
+ baŸlang‡ dizinine kadar gidebilir ve o srcdeki
+ btn dosyalar taratabilirsiniz.
+; -----------------------------------------
+<Help>
+Yardm Pencereleri
+ ARA'nn yardm sistemi hypertext olup daha iyisi
+ bulunmamaktadr :)
+; -----------------------------------------
+<stealth>
+Stealth Virsler
+ Bu tip virsler hafzada aktif iken ‡eŸitli y”ntemlerle
+ anti-virs programlarn kandrabilirler.
+; -----------------------------------------
+<end>
+

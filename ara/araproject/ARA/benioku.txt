@@ -1,0 +1,13 @@
+Diyecek fazla birüey yok.....iüte epeyce înce yazçlmçü bir programçmçn
+kaynak kodlarç. Ben bile hatçrlamçyorum üimdi ne olduklarçnç :)
+Sadece hepsini aáçn ve Borland C++ 3.1 projelerini aáçn..dizin yerlerini
+gerekirse deßiütirin projelerden ve build yapçn. Umarçm iüinize yarar! :)
+Ve hiábir garantileri yoktur...her tÅrlÅ riski gîz înÅne alarak kullançn.
+Doßru ya da yanlçü kullançmlarçndan doßacak hiábir üeyden beni sorumlu
+tutamazsçnçz! Bu kulaßçnçza hoü gelmiyorsa program ve kaynak kodlarçnç
+kullanmayçn :)
+
+
+http://rasel.ada.net.tr
+bulent@ada.com.tr
+

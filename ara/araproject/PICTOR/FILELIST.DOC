@@ -1,0 +1,128 @@
+FILELIST.DOC
+
+Directory	Filename	Description
+---------	--------	-----------
+\		PICTORSB.LIB	Borland small memory model library
+		PICTORMB.LIB	Borland medium memory model library
+		PICTORCB.LIB	Borland compact memory model library
+		PICTORLB.LIB	Borland large memory model library
+		PICTORSM.LIB	Microsoft small memory model library
+		PICTORMM.LIB	Microsoft medium memory model library
+		PICTORCM.LIB	Microsoft compact memory model library
+		PICTORLM.LIB	Microsoft large memory model library
+		COMLIB.H	Include files (also in \LIBSRC directory)
+		COMPRESS.H
+		PICTOR.H
+		README.DOC	Read-me text file
+		FILELIST.DOC	File description text file (the file that
+				you are viewing)
+		PICTOR.DOC	Pictor User's Guide and Reference
+		INSTALL.EXE	Installation program
+		PLIBDISK.151	Used by installation program
+
+\ED		ED.C		Source code for Ed text-editor
+		COMMANDS.C
+		NAVIGATE.C
+		BUFFERS.C
+		DATA.C
+		ED.H		Ed include file
+		ED.TXT		Ed help file (uncompiled)
+
+\EXAMPLES	CENTER.C	Example programs from manual
+		COMPRESS.C
+		HELPRUN.C
+		HPUTS.C
+		INSTCLCK.C
+		KBDEDIT.C
+		KBDSHIFT.C
+		LISTBOX.C
+		MSGBOX.C
+		MULTEDIT.C
+		PICKFILE.C
+		RUNMENU.C
+		TONE.C
+		UNCOMP.C
+		WOPEN.C
+		WPANE.C
+		XPRINTF.C
+
+\HELP		HC.C		Source code for help compiler
+		VH.C		Source code for help viewer utility
+
+\LIBSRC		MAKEFILE	Library make-file
+		COMLIB.H	Include files (also in \ directory)
+		COMPRESS.H
+		PICTOR.H
+		CLOCK.ASM	Assembler source files
+		COMLIB.ASM
+		HOOKINTS.ASM
+		PRNWRITE.ASM
+		BEEP.C		C source files
+		CLS.C
+		COMGETS.C
+		COMPRESS.C
+		COMPUTS.C
+		COMREAD.C
+		COMWRITE.C
+		EDITBOX.C
+		FRAME.C
+		FREETREE.C
+		GETALTKY.C
+		GETCURS.C
+		GETHOTKY.C
+		GETSCRN.C
+		GETVCONF.C
+		GETWPOS.C
+		HELP.C
+		HPUTS.C
+		HSTRLEN.C
+		INITVID.C
+		KBDEDIT.C
+		KBDFLUSH.C
+		KBDREAD.C
+		KBDREADY.C
+		KBDSHIFT.C
+		LISTBOX.C
+		MENU.C
+		MSGBOX.C
+		MULTEDIT.C
+		PAUSE.C
+		PICKFILE.C
+		PRNPUTC.C
+		PRNPUTS.C
+		PUSHCURS.C
+		PUSHSTAT.C
+		PUTSCRN.C
+		SCROLL.C
+		SETCTYPE.C
+		SETCURS.C
+		SETWPOS.C
+		SHOWCURS.C
+		STATUSBR.C
+		TONE.C
+		UNCOMP.C
+		VGETCA.C
+		VPUTA.C
+		VPUTC.C
+		VPUTCA.C
+		VPUTS.C
+		VREPA.C
+		VREPC.C
+		WCLREOL.C
+		WCOLOR.C
+		WOPEN.C
+		WPANE.C
+		WPUTC.C
+		WPUTS.C
+		WREPA.C
+		WREPC.C
+		WSYNCCUR.C
+		WTITLE.C
+		XPRINTF.C
+
+\UTILS		ED.EXE		Ed text editor program
+		ED.HLP		Ed help file
+		HC.EXE		Help compiler utility
+		VH.EXE		Help viewer utility
+		KBDREAD.C	Source code for KBDREAD.EXE
+		KBDREAD.EXE	Utility to display keyboard codes
